@@ -5,7 +5,6 @@
   "type": "module",
   "scripts": {
     "dev": "wrangler dev ${PORT:+--port $PORT}",
-    "prepare": "lefthook install",
     "types": "wrangler types",
     "types:check": "wrangler types --check",
     "fmt": "oxfmt --write .",

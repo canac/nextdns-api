@@ -15,8 +15,6 @@ jobs:
           - name: Lint
             run: pnpm lint
           - name: Type check
-            run: pnpm typecheck
-          - name: Worker types
             run: pnpm types:check
     steps:
       - uses: actions/checkout@v7

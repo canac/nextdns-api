@@ -6,11 +6,10 @@
   "scripts": {
     "dev": "wrangler dev ${PORT:+--port $PORT}",
     "types": "wrangler types",
-    "types:check": "wrangler types --check",
+    "types:check": "wrangler types --check && tsc --noEmit",
     "fmt": "oxfmt --write .",
     "fmt:check": "oxfmt --check .",
-    "lint": "oxlint",
-    "typecheck": "tsc --noEmit"
+    "lint": "oxlint"
   },
   "dependencies": {
     "zod": "^4.6.7"
